@@ -1,0 +1,70 @@
+body {
+  font-family: 'Cormorant Garamond', serif;
+  margin: 0;
+  padding: 0;
+
+  /* Fondo */
+  background-image: url('/Crud.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;   
+  background-attachment: fixed; 
+  min-height: 100vh; 
+}
+
+
+.contenedor {
+  background: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  font-family: 'Cinzel Decorative', cursive;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #3b82f6;
+  color: white;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e2e8f0;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
